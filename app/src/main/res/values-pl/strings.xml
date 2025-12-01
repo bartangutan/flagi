@@ -2,4 +2,6 @@
 <resources>
     <string name="app_name">FlagApp</string>
     <string name="polecenie">Wybierz kolory, które nie są we fladze Polski</string>
+    <string name="ostrzezenie">Tego przycisku nie wybieraj</string>
+    <string name="brawo">Brawo to jest flaga polski!</string>
 </resources>

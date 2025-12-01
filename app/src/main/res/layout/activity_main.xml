@@ -11,6 +11,7 @@
     android:gravity="center">
 
     <TextView
+        android:id="@+id/textViewPolecenie"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:textSize="24sp"
@@ -33,7 +34,9 @@
             android:layout_weight="1"
 
             android:backgroundTint="@color/white"
-            android:layout_margin="@dimen/margin"/>
+            android:layout_margin="@dimen/margin"
+            android:onClick="dobry"
+            />
 
         <Button
             android:id="@+id/button2"
@@ -42,7 +45,8 @@
             android:layout_weight="1"
 
             android:backgroundTint="#0F0"
-            android:layout_margin="@dimen/margin"/>
+            android:layout_margin="@dimen/margin"
+            android:onClick="ukryj"/>
 
         <Button
             android:id="@+id/button3"
@@ -51,7 +55,9 @@
             android:layout_weight="1"
 
             android:backgroundTint="#FF0"
-            android:layout_margin="@dimen/margin"/>
+            android:layout_margin="@dimen/margin"
+            android:onClick="ukryj"
+            />
     </LinearLayout>
 
     <LinearLayout
@@ -66,7 +72,9 @@
             android:layout_weight="1"
 
             android:backgroundTint="#FF0000"
-            android:layout_margin="@dimen/margin"/>
+            android:layout_margin="@dimen/margin"
+            android:onClick="dobry"
+            />
 
         <Button
             android:id="@+id/button5"
@@ -75,7 +83,9 @@
             android:layout_weight="1"
 
             android:backgroundTint="#0026FF"
-            android:layout_margin="@dimen/margin"/>
+            android:layout_margin="@dimen/margin"
+            android:onClick="ukryj"
+            />
 
         <Button
             android:id="@+id/button6"
@@ -84,7 +94,9 @@
             android:layout_weight="1"
 
             android:backgroundTint="#FF6600"
-            android:layout_margin="@dimen/margin"/>
+            android:layout_margin="@dimen/margin"
+            android:onClick="ukryj"
+            />
     </LinearLayout>
 
 </LinearLayout>
